@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 Disallow: /previa/
 Disallow: /painel/
+Disallow: /propostas/
 
 Sitemap: https://romanno.com.br/sitemap.xml
