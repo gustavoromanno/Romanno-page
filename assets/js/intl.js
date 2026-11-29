@@ -43,7 +43,7 @@ document.addEventListener("DOMContentLoaded", function () {
     setError(el, msg);
     return !msg;
   }
-  var inputs = form.querySelectorAll("input:not([name=_hp]), textarea");
+  var inputs = form.querySelectorAll("input:not([name=_hp]):not([type=checkbox]), textarea");
   inputs.forEach(function (el) {
     el.addEventListener("blur", function () { if (el.value.trim()) check(el); });
     el.addEventListener("input", function () { if (fieldOf(el).classList.contains("invalid")) check(el); });
@@ -66,13 +66,16 @@ document.addEventListener("DOMContentLoaded", function () {
     var v = function (n) { return form[n].value.trim(); };
     var ref = reference();
     var site = v("website");
+    // Página de limpeza: oferta fixa no data-offer do form. Site geral: serviços marcados pelo visitante.
+    var marcados = [].map.call(form.querySelectorAll('input[name="services"]:checked'), function (c) { return c.value; });
+    var servicos = form.dataset.offer ? [form.dataset.offer] : (marcados.length ? marcados : ["Not sure yet"]);
     // Mesmo formato do orçamento em português (assets/js/orcamento.js), mais os campos da região.
     var data = {
       protocolo: ref,
       enviado_em: new Date().toISOString(),
       regiao: R.code,
       idioma: R.locale,
-      servicos: ["Website for a cleaning " + (R.code === "GB" ? "company (UK)" : "business (US)")],
+      servicos: servicos,
       ja_tem: site ? ["Website: " + site] : [],
       descricao: v("project") + "\n\n" + (R.code === "US" ? "City and state: " : "Town or city: ") + v("city") + (site ? "\nCurrent website: " + site : ""),
       prazo: "",

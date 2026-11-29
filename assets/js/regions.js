@@ -23,7 +23,7 @@ window.ROMANNO_REGIONS = {
       send: "Send my website quote request",
       failed: "We couldn't send your request. Please try again, or email us at ",
       doneTitle: "Thanks, your request was sent.",
-      doneText: "We'll reply by email with questions or a quote for your website. Your reference is "
+      doneText: "We'll reply by email with questions or a quote for your project. Your reference is "
     }
   },
   gb: {
@@ -43,7 +43,7 @@ window.ROMANNO_REGIONS = {
       send: "Send my website quote request",
       failed: "We couldn't send your enquiry. Please try again, or email us at ",
       doneTitle: "Thank you, your enquiry has been sent.",
-      doneText: "We'll reply by email with any questions or a quote for your website. Your reference is "
+      doneText: "We'll reply by email with any questions or a quote for your project. Your reference is "
     }
   }
 };

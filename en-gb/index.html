@@ -3,19 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Websites for Cleaning Companies | Romanno Tecnologia</title>
-<meta name="description" content="Mobile-friendly websites for UK cleaning companies, starting with London: up to four pages, a quote enquiry form and launch setup for £549 one-off. Optional website care from £119/month.">
+<title>Websites, Web Systems and AI Automation | Romanno Tecnologia</title>
+<meta name="description" content="Romanno Tecnologia builds websites, online shops, web systems and AI automation for small and medium businesses in the UK. Fixed scope, written proposal, delivered remotely from Brazil.">
 <meta name="theme-color" content="#1C3B2E">
 <link rel="canonical" href="https://romanno.com.br/en-gb/">
 <link rel="alternate" hreflang="en-US" href="https://romanno.com.br/en-us/">
 <link rel="alternate" hreflang="en-GB" href="https://romanno.com.br/en-gb/">
-<link rel="alternate" hreflang="x-default" href="https://romanno.com.br/en-us/">
+<link rel="alternate" hreflang="pt-BR" href="https://romanno.com.br/">
+<link rel="alternate" hreflang="x-default" href="https://romanno.com.br/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Romanno Tecnologia">
-<meta property="og:title" content="Websites for Cleaning Companies | Romanno Tecnologia">
-<meta property="og:description" content="Mobile-friendly websites for UK cleaning companies, starting with London: up to four pages, a quote enquiry form and launch setup for £549 one-off. Optional website care from £119/month.">
+<meta property="og:title" content="Websites, Web Systems and AI Automation | Romanno Tecnologia">
+<meta property="og:description" content="Romanno Tecnologia builds websites, online shops, web systems and AI automation for small and medium businesses in the UK. Fixed scope, written proposal, delivered remotely from Brazil.">
 <meta property="og:url" content="https://romanno.com.br/en-gb/">
-<meta property="og:image" content="https://romanno.com.br/assets/img/og/sites.jpg">
+<meta property="og:image" content="https://romanno.com.br/assets/img/og.jpg">
 <meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -41,130 +42,336 @@
       <svg class="brand-mark" viewBox="252 195 360 360" fill="none" aria-hidden="true"><circle cx="432" cy="375" r="167" stroke="#B8BEC2" stroke-width="8"/><circle cx="551" cy="255" r="13" fill="currentColor"/><g stroke="currentColor" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"><path d="M376 287V461"/><path d="M376 287H457L495 325V339L457 386H376"/><path d="M457 386L485 444"/></g><g fill="currentColor"><circle cx="376" cy="287" r="17"/><circle cx="376" cy="462" r="17"/><circle cx="374" cy="387" r="11"/><circle cx="495" cy="337" r="13"/></g><circle cx="493" cy="462" r="14" stroke="currentColor" stroke-width="9"/></svg>
       <span class="brand-text"><b>ROMANNO</b><small>Tecnologia</small></span>
     </a>
-    <nav class="menu" aria-label="Main">
-      <a href="#included">What's included</a>
-      <a href="#sample">Sample website</a>
-      <a href="#how">How it works</a>
-      <a href="#pricing">Pricing</a>
-      <a href="#faq">FAQ</a>
-    </nav>
-    <div class="nav-actions"><details class="region"><summary aria-label="Region: United Kingdom. Change region"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span class="rl">United Kingdom</span></summary><ul><li><a href="../en-us/" hreflang="en-US" lang="en-US">United States <small>USD</small></a></li><li><a href="../en-gb/" hreflang="en-GB" lang="en-GB" aria-current="true">United Kingdom <small>GBP</small></a></li><li><a href="../" hreflang="pt-BR" lang="pt-BR">Brasil <small>BRL</small></a></li></ul></details><a class="btn primary" href="#quote">Request a Free Website Quote <span class="arr">→</span></a></div>
+    <nav class="menu" aria-label="Main"><a href="#services">Services</a><a href="#work">Our work</a><a href="#process">How we work</a><a href="#why">Why us</a><a href="#faq">FAQ</a></nav>
+    <div class="nav-actions"><details class="region"><summary aria-label="Region: United Kingdom. Change region"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span class="rl">United Kingdom</span></summary><ul><li><a href="../en-us/" hreflang="en-US" lang="en-US">United States <small>USD</small></a></li><li><a href="../en-gb/" hreflang="en-GB" lang="en-GB" aria-current="true">United Kingdom <small>GBP</small></a></li><li><a href="../" hreflang="pt-BR" lang="pt-BR">Brasil <small>BRL</small></a></li></ul></details><a class="btn primary" href="./#quote">Request a quote <span class="arr">→</span></a></div>
     <button class="menu-toggle" aria-label="Open menu" aria-expanded="false"><span></span></button>
   </div>
 </header>
 
 <main>
-  <section class="page-hero lp-hero">
-    <div class="container lp-hero-grid">
+  <section class="hero">
+    <canvas id="heroCanvas" aria-hidden="true"></canvas>
+    <div class="container hero-grid">
       <div class="reveal">
-        <div class="eyebrow">Web design for cleaning companies</div>
-        <h1>Websites for <em>cleaning companies</em></h1>
-        <p class="lead">Show customers what you clean, which areas you cover, and how to request a quote from their phone.</p>
-        <div class="intl-price"><b data-price="build">£549</b><span>one-off website build</span></div>
+        <div class="eyebrow">Websites · Systems · Automation</div>
+        <h1>Technology built for your business, <em>from domain to live system.</em></h1>
+        <p class="lead">We build websites, online shops, web systems and AI automation for businesses that want to stop improvising and run organised processes, with a written scope, formal delivery and support from people who understand how a business runs.</p>
         <div class="hero-actions">
-          <a class="btn primary" href="#quote">Request a Free Website Quote <span class="arr">→</span></a>
-          <a class="btn" href="demo/">View a Sample Website</a>
+          <a class="btn primary" href="#quote">Request a quote <span class="arr">→</span></a>
+          <a class="btn" href="#work">See our work <span class="arr">↓</span></a>
         </div>
-        <p class="intl-support">A mobile-friendly website with up to four pages, a quote enquiry form, and launch setup. Optional website care starts at <span data-price="care">£119</span>/month.</p>
-        <p class="intl-based"><i aria-hidden="true"></i>Based in Brazil · working remotely with cleaning companies in the UK, starting with London</p>
+        <div class="hero-trust">
+          <div><b>4 years</b>in support, ERP and digital projects</div>
+          <div><b>End to end</b>domain, design, code and automation</div>
+          <div><b>Written contract</b>registered company, invoice for every payment</div>
+        </div>
       </div>
-      <div class="lp-visual reveal">
-        <a class="dm-phone" href="demo/" aria-label="Open the demo website for Primrose Clean Co., a fictional cleaning company">
-          <span class="demo-tag">Demo website</span>
-          <div class="lp-phone" aria-hidden="true"><div class="lp-phone-in">
-            <div class="dm-top"><b>Primrose Clean Co.</b><span>☰</span></div>
-            <div class="dm-cover"><small>London</small><strong>A cleaner home, without the fuss.</strong><p>Domestic Cleaning, Deep Cleaning, End of Tenancy Cleaning and more.</p></div>
-            <div class="dm-cta">Request a Free Quote</div>
-            <div class="dm-list"><span>Domestic Cleaning<em>›</em></span><span>Deep Cleaning<em>›</em></span><span>End of Tenancy Cleaning<em>›</em></span></div>
-            <div class="dm-area"><b>Areas We Cover</b>Camden · Islington · Hackney · Westminster · Southwark</div>
-          </div></div>
-        </a>
+      <div class="hero-visual reveal">
+        <div class="mock" role="img" aria-label="Illustrative example of a project proposal">
+          <div class="mock-h"><span>Project proposal</span><i>Illustrative example</i></div>
+          <div class="mock-row"><span>Scope</span><b>Website + online shop + automation</b></div>
+          <div class="mock-row"><span>Estimated timeline</span><b>4 weeks</b></div>
+          <div class="mock-bar"><i></i></div>
+          <ul class="mock-steps">
+            <li class="ok">Discovery<small>call and process review</small></li>
+            <li class="ok">Design and prototype<small>approved before any code</small></li>
+            <li class="cur">Development<small>weekly releases for review</small></li>
+            <li>Launch and handover<small>domain, DNS, documentation</small></li>
+          </ul>
+          <div class="mock-foot"><span class="pill">Fixed scope</span>you know what you get and when</div>
+        </div>
+        <div class="chip"><span class="chip-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span><div><b>Reply within 2 working days</b><small>a clear quote, no obligation</small></div></div>
       </div>
     </div>
   </section>
 
-  <section class="sec" id="included">
+  <section class="strip">
     <div class="container">
-      <div class="sec-head center reveal"><div class="eyebrow">What's included</div><h2>What&#x27;s included in your website</h2><p>Four pages that answer what customers ask before they book: what you clean, which areas you cover, and how to get a quote.</p></div>
-      <div class="pages4"><article class="page4 reveal"><span class="path">yourcompany.co.uk/</span><h3>Home</h3><ul><li>What you clean, in one sentence</li><li>The areas you cover at a glance</li><li>A clear “Request a Free Quote” button</li></ul></article><article class="page4 reveal"><span class="path">yourcompany.co.uk/services</span><h3>Services</h3><ul><li>Domestic Cleaning</li><li>Deep Cleaning</li><li>End of Tenancy Cleaning</li><li>Commercial Cleaning</li></ul></article><article class="page4 reveal"><span class="path">yourcompany.co.uk/areas-we-cover</span><h3>Areas We Cover</h3><ul><li>The boroughs, towns and postcodes you cover</li><li>A quick answer to “Do you cover my area?”</li></ul></article><article class="page4 reveal"><span class="path">yourcompany.co.uk/contact</span><h3>Contact</h3><ul><li>A short quote enquiry form</li><li>Your phone number and email</li><li>Opening hours and how quickly you reply</li></ul></article></div>
-      <div class="incl reveal"><span>Up to four pages</span><span>Mobile-friendly layout</span><span>Quote enquiry form</span><span>Launch setup</span><span>Designed for phones first</span></div>
+      <div class="benefits reveal">
+        <div class="benefit"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h12"/></svg></div><div><strong>Business first</strong><span>Real experience with billing, tax documents and ERP before writing code.</span></div></div>
+        <div class="benefit"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 16 0 8 8 0 0 0-16 0z"/><path d="M4 12h16M12 4c2.5 2.5 2.5 13.5 0 16M12 4c-2.5 2.5-2.5 13.5 0 16"/></svg></div><div><strong>From zero to live</strong><span>Domain, DNS, brand, website, shop and automation in one place.</span></div></div>
+        <div class="benefit"><div class="ic"><svg viewBox="0 0 24 24"><path d="M6 3h9l3 3v15H6z"/><path d="M9 11h6M9 15h6"/></svg></div><div><strong>Contract and invoice</strong><span>A registered company, with scope and timeline in writing.</span></div></div>
+        <div class="benefit"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div><div><strong>Documented handover</strong><span>Accounts in your name, documentation and training at the end.</span></div></div>
+      </div>
     </div>
   </section>
 
-  <section class="sec cases-sec" id="sample">
-    <div class="container demo-grid">
+  <section class="sec" id="services">
+    <div class="container">
+      <div class="sec-head center reveal"><div class="eyebrow">Services</div><h2>What we do, <em>from brief to delivery.</em></h2><p>Tailored projects for small and medium businesses, shops and professionals who need a strong online presence and processes that run on their own.</p></div>
+      <div class="services">
+        <article class="service reveal">
+          <span class="num">01</span>
+          <div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M8 21h8"/></svg></div>
+          <h3>Websites and landing pages</h3>
+          <p>Company websites, portfolios and sales pages that are fast, responsive and ready for Google, with original design that doesn't look like a template.</p>
+          <div class="tags"><span>Company site</span><span>Landing page</span><span>Technical SEO</span></div>
+          <a class="link-arrow" href="cleaning-websites/" style="margin-top:18px">Websites for cleaning companies <span>→</span></a>
+        </article>
+        <article class="service reveal">
+          <span class="num">02</span>
+          <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="5"/><path d="M12 3.5v3M20.5 12h-3"/></svg></div>
+          <h3>Brand identity</h3>
+          <p>A brand ready for digital: logo, palette, typography and usage guidelines designed to work on your website, social media, messaging apps and business cards.</p>
+          <div class="tags"><span>Logo</span><span>Palette</span><span>Brand guidelines</span><span>Stationery</span><span>Social media</span></div>
+        </article>
+        <article class="service reveal">
+          <span class="num">03</span>
+          <div class="ic"><svg viewBox="0 0 24 24"><path d="M5 7h14l-1.5 11h-11z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg></div>
+          <h3>E-commerce</h3>
+          <p>An online shop set up and ready to sell: theme, catalog, shipping, payments, pricing and company pages, on Shopify and other platforms.</p>
+          <div class="tags"><span>Shopify</span><span>Catalog</span><span>Pricing</span></div>
+        </article>
+        <article class="service reveal">
+          <span class="num">04</span>
+          <div class="ic"><svg viewBox="0 0 24 24"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3M13.5 6l-3 12"/></svg></div>
+          <h3>Web systems</h3>
+          <p>Internal dashboards, customer portals and custom platforms, built with Java and Spring Boot, a PostgreSQL database and a documented API.</p>
+          <div class="tags"><span>Java</span><span>Spring Boot</span><span>PostgreSQL</span></div>
+        </article>
+        <article class="service wide reveal">
+          <span class="num">05</span>
+          <div class="ic"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.5 6h7M7.2 8.2l3.6 7.4M16.8 8.2l-3.6 7.4"/></svg></div>
+          <h3>AI process automation</h3>
+          <p>n8n workflows that connect WhatsApp, email, spreadsheets and your CRM: orders that become tasks, leads that land in the right place, reports that build themselves. Less manual work and fewer typing mistakes.</p>
+          <div class="tags"><span>n8n</span><span>WhatsApp</span><span>Spreadsheets</span><span>CRM</span><span>AI</span></div>
+        </article>
+        <article class="service reveal">
+          <span class="num">06</span>
+          <div class="ic"><svg viewBox="0 0 24 24"><path d="M4 5h16v10H4z"/><path d="M8 19h8M12 15v4"/><path d="M8 9h3M8 12h6"/></svg></div>
+          <h3>Support and maintenance</h3>
+          <p>Your website or system always online: updates, backups, fixes, small changes and remote support for your team, on a monthly plan with no surprises.</p>
+          <div class="tags"><span>Updates</span><span>Backups</span><span>Remote support</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="builder" style="padding-top:0">
+    <div class="container lp-check-grid">
       <div class="reveal">
-        <div class="eyebrow">Sample website</div>
-        <h2>See the path from <em>search to quote.</em></h2>
-        <p class="muted">This demo shows how a customer on a phone moves through a cleaning company website and asks for a quote. London is the example market. Primrose Clean Co. is a fictional company made for this demo.</p>
-        <ol class="path3"><li><div><b>See what you clean</b><span>Services are listed with a short description, so customers find the right one quickly.</span></div></li><li><div><b>Check the areas you cover</b><span>The Areas We Cover page answers whether you work in their part of town.</span></div></li><li><div><b>Request a Free Quote</b><span>One tap opens a short enquiry form. The enquiry goes straight to your inbox.</span></div></li></ol>
-        <div class="hero-actions"><a class="btn primary" href="demo/">View a Sample Website <span class="arr">→</span></a></div>
+        <div class="eyebrow">More than a page builder</div>
+        <h2>You run your business. <em>We run the project.</em></h2>
+        <p class="muted">Page builders are a fine choice if you want to do it yourself. Many businesses come to us after finding they're hard to customise beyond the template, and that keeping everything organised and up to date takes time away from their real work.</p>
+        <div class="hero-actions"><a class="btn primary" href="#quote">Request a quote <span class="arr">→</span></a></div>
       </div>
-      <div class="lp-visual reveal">
-        <a class="dm-phone" href="demo/" aria-label="Open the demo website">
-          <span class="demo-tag">Demo website</span>
-          <div class="lp-phone" aria-hidden="true"><div class="lp-phone-in">
-            <div class="dm-top"><b>Primrose Clean Co.</b><span>☰</span></div>
-            <div class="dm-cover"><small>Get your free quote</small><strong>Tell us about your home</strong><p>We reply within one working day.</p></div>
-            <div class="dm-list"><span>Name<em></em></span><span>Phone or email<em></em></span><span>Postcode<em></em></span><span>Service<em>Deep Cleaning</em></span></div>
-            <div class="dm-cta">Request a Free Quote</div>
-          </div></div>
-        </a>
+      <ul class="lp-check builder-list reveal">
+        <li><b>Project management and advice</b><span>We gather requirements, answer your questions and keep the project moving, from the first call to launch.</span></li>
+        <li><b>Intentional design</b><span>Professional and accessible design based on your brand and your customers, not just fonts and colours that look nice.</span></li>
+        <li><b>Content organised for you</b><span>We structure your pages and help write the text, so visitors find what they need quickly.</span></li>
+        <li><b>SEO from day one</b><span>Page titles, descriptions, fast loading and the technical setup Google needs to understand your site.</span></li>
+        <li><b>Security</b><span>HTTPS, accounts in your name with two-step verification, backups and updates on a care plan.</span></li>
+        <li><b>Custom features</b><span>When you need more than a brochure site, such as forms, integrations or a customer area, we build it.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec cases-sec" id="work">
+    <div class="container">
+      <div class="sec-head center reveal"><div class="eyebrow">Our work</div><h2>Real projects, <em>from idea to launch.</em></h2><p>Each case shows the problem, what was delivered and the technology behind it. The project pages are in Portuguese.</p></div>
+      <div class="cases">
+        <article class="case case-buckley reveal">
+          <div class="case-visual fr">
+            <div class="screen shots" data-shots>
+              <div class="screen-bar"><i></i><i></i><i></i><span>buckley.com.br</span></div>
+              <div class="shots-view">
+                <img class="on" src="../assets/img/buckley/tela-inicio.jpg" alt="Buckley: overview showing the forecast balance for the end of the month and how much can be spent per day" width="1400" height="960" loading="lazy">
+                <img src="../assets/img/buckley/tela-empresa.jpg" alt="Buckley: personal and business profiles in the same app" width="1400" height="960" loading="lazy">
+                <img src="../assets/img/buckley/tela-planos.jpg" alt="Buckley: Free, Personal and Personal + Business plans" width="1400" height="960" loading="lazy">
+              </div>
+              <div class="shots-tabs" role="tablist" aria-label="Buckley screens">
+                <button type="button" class="on" aria-selected="true">Overview</button>
+                <button type="button" aria-selected="false">Personal and business</button>
+                <button type="button" aria-selected="false">Plans</button>
+              </div>
+            </div>
+          </div>
+          <div class="case-body">
+            <div class="case-meta"><span class="status"><i></i>Live</span><small>Web + app · Java · Brazil</small></div>
+            <h3><img src="../assets/img/buckley/logo.svg" alt="" width="36" height="36">Buckley</h3>
+            <p>A personal finance app for the Brazilian market that ends end-of-month surprises: it organises money, shows how much you can spend per day and warns you before every bill is due.</p>
+            <ul>
+              <li>Daily spending allowance and a monthly spending limit</li>
+              <li>Card statements in the right month and bank statement import without rework</li>
+              <li>Up to 4 business profiles kept apart from personal finances</li>
+              <li>Free and paid plans, with subscriptions handled in the app</li>
+            </ul>
+            <div style="display:flex;gap:22px;flex-wrap:wrap;align-items:center">
+              <a class="link-arrow" href="../projetos/buckley.html" hreflang="pt-BR">View project <span>→</span></a>
+              <a class="link-arrow" href="https://www.buckley.com.br/" target="_blank" rel="noopener" hreflang="pt-BR">Visit buckley.com.br <span>↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="case reveal">
+          <div class="case-visual rm">
+            <div class="screen shots" data-shots>
+              <div class="screen-bar"><i></i><i></i><i></i><span>r&amp;m unisex apparel co.</span></div>
+              <div class="shots-view">
+                <img class="on" src="../assets/img/rm/manual-p3.jpg" alt="R&amp;M: main logo lock-ups" width="1400" height="989" loading="lazy">
+                <img src="../assets/img/rm/manual-p10.jpg" alt="R&amp;M: packaging and shipping" width="1400" height="989" loading="lazy">
+                <img src="../assets/img/rm/manual-p11.jpg" alt="R&amp;M: hang tag, woven label and embroidery" width="1400" height="989" loading="lazy">
+              </div>
+              <div class="shots-tabs" role="tablist" aria-label="Brand guidelines pages">
+                <button type="button" class="on" aria-selected="true">Logo</button>
+                <button type="button" aria-selected="false">Packaging</button>
+                <button type="button" aria-selected="false">Labels</button>
+              </div>
+            </div>
+          </div>
+          <div class="case-body">
+            <div class="case-meta"><span class="status">Brand identity</span><small>Fashion · United Kingdom</small></div>
+            <h3>R&amp;M Unisex Apparel Co.</h3>
+            <p>Brand guidelines for a timeless unisex clothing label, made to order in the United Kingdom.</p>
+            <ul>
+              <li>“RM” monogram, wordmark and vertical and horizontal lock-ups</li>
+              <li>Navy, linen and copper palette, set in Marcellus and Manrope</li>
+              <li>Stationery, shipping packaging, hang tag, woven label and embroidery</li>
+              <li>Social media kit and an HTML brand book</li>
+            </ul>
+            <a class="link-arrow" href="../projetos/rm-apparel.html" hreflang="pt-BR">View project <span>→</span></a>
+          </div>
+        </article>
+
+        <article class="case reveal">
+          <div class="case-visual dark">
+            <div class="screen shots" data-shots>
+              <div class="screen-bar"><i></i><i></i><i></i><span>romanoconcursos.com.br</span></div>
+              <div class="shots-view">
+                <img class="on" src="../assets/img/cases/concursos-home.jpg" alt="Romanno Concursos: home page with daily goal and a question preview" width="875" height="642" loading="lazy">
+                <img src="../assets/img/cases/concursos-desempenho.jpg" alt="Romanno Concursos: performance dashboard" width="875" height="622" loading="lazy">
+                <img src="../assets/img/cases/concursos-concursos.jpg" alt="Romanno Concursos: exam catalog" width="605" height="663" loading="lazy">
+              </div>
+              <div class="shots-tabs" role="tablist" aria-label="Platform screens">
+                <button type="button" class="on" aria-selected="true">Home</button>
+                <button type="button" aria-selected="false">Performance</button>
+                <button type="button" aria-selected="false">Exams</button>
+              </div>
+            </div>
+          </div>
+          <div class="case-body">
+            <div class="case-meta"><span class="status">Live · evolving</span><small>Web platform · Java · Brazil</small></div>
+            <h3>Romanno Concursos</h3>
+            <p>A study platform for Brazilian public-sector exams, with a question bank, timed mock exams and performance tracking.</p>
+            <ul>
+              <li>Combined filters by subject, exam board, year and topic, with instant marking</li>
+              <li>Timed mock exams, spaced review and question notebooks</li>
+              <li>Performance dashboard, daily goals and a target per exam and role</li>
+              <li>AI-assisted exam import and Stripe payments</li>
+              <li>Java + Spring Boot, PostgreSQL, automated tests and continuous deployment</li>
+            </ul>
+            <a class="link-arrow" href="../projetos/romano-concursos.html" hreflang="pt-BR">View project <span>→</span></a>
+          </div>
+        </article>
+
+        <article class="case reveal">
+          <div class="case-visual">
+            <div class="screen shots" data-shots>
+              <div class="screen-bar"><i></i><i></i><i></i><span>ravena semijoias</span></div>
+              <div class="shots-view">
+                <img class="on" src="../assets/img/ravena/kit-p1.jpg" alt="Cover of the Ravena Semijoias brand kit" width="1400" height="989" loading="lazy">
+                <img src="../assets/img/ravena/logos.jpg" alt="Ravena logo versions" width="1400" height="322" loading="lazy" style="object-fit:contain;background:#FAFBFA">
+                <img src="../assets/img/ravena/embalagem.jpg" alt="Ravena packaging" width="1400" height="478" loading="lazy" style="object-fit:contain;background:#1C3B2E">
+              </div>
+              <div class="shots-tabs" role="tablist" aria-label="Project images">
+                <button type="button" class="on" aria-selected="true">Kit</button>
+                <button type="button" aria-selected="false">Logo</button>
+                <button type="button" aria-selected="false">Packaging</button>
+              </div>
+            </div>
+          </div>
+          <div class="case-body">
+            <div class="case-meta"><span class="status">E-commerce</span><small>Online shop · Brand identity · Brazil</small></div>
+            <h3>Ravena Semijoias</h3>
+            <p>A sterling silver jewellery brand built from scratch, from the identity kit to checkout.</p>
+            <ul>
+              <li>Full brand identity and brand guidelines</li>
+              <li>Online shop with a customised theme and CSS</li>
+              <li>DNS, domain and SSL certificate set up</li>
+              <li>Pricing spreadsheet for 200 SKUs with margins by price band</li>
+              <li>Content calendar and scripts for Reels and TikTok</li>
+            </ul>
+            <a class="link-arrow" href="../projetos/ravena-semijoias.html" hreflang="pt-BR">View project <span>→</span></a>
+          </div>
+        </article>
       </div>
     </div>
   </section>
 
-  <section class="sec process" id="how">
+  <section class="sec process" id="process">
     <div class="container">
-      <div class="sec-head center reveal"><div class="eyebrow">How It Works</div><h2>Three steps <em>to your new website.</em></h2></div>
-      <div class="steps how3"><div class="step lp-step reveal"><span class="n">01</span><h3>Tell us about your business</h3><p>Share your services, the areas you cover, your logo and any photos. Fill in the enquiry form below to start.</p></div><div class="step lp-step reveal"><span class="n">02</span><h3>Review your website</h3><p>We build your site and send you a preview link. You ask for changes before anything goes live.</p></div><div class="step lp-step reveal"><span class="n">03</span><h3>Approve and launch</h3><p>Once you approve, we publish your site on your domain and test the quote form with you.</p></div></div>
+      <div class="sec-head center reveal"><div class="eyebrow">How we work</div><h2>Five stages, <em>no surprises along the way.</em></h2><p>You approve each stage before we move on. No project that disappears for weeks.</p></div>
+      <div class="steps">
+        <div class="step reveal"><span class="n">01</span><h3>Discovery</h3><p>A call about your business, your current process and what the project needs to achieve.</p><span class="when">Day 1</span></div>
+        <div class="step reveal"><span class="n">02</span><h3>Proposal</h3><p>Fixed scope, timeline, price and what's not included, all in writing.</p><span class="when">Within 2 working days</span></div>
+        <div class="step reveal"><span class="n">03</span><h3>Design</h3><p>A clickable prototype to approve before a single line of code.</p><span class="when">Week 1</span></div>
+        <div class="step reveal"><span class="n">04</span><h3>Development</h3><p>Weekly releases on a test site so you can follow progress.</p><span class="when">Depends on scope</span></div>
+        <div class="step reveal"><span class="n">05</span><h3>Launch</h3><p>Domain, DNS, accounts in your name, documentation and training.</p><span class="when">Final delivery</span></div>
+      </div>
     </div>
   </section>
 
-  <section class="sec" id="pricing">
-    <div class="container">
-      <div class="sec-head center reveal"><div class="eyebrow">Pricing</div><h2>One price for your website. <em>Care is optional.</em></h2><p>Prices in GBP. You receive a written proposal before you pay anything.</p></div>
-      <div class="prices">
-        <article class="price main reveal"><span class="kind">One-off</span><h3>Website build</h3><div class="amt"><b data-price="build">£549</b><span>one-off</span></div><ul><li>Up to four pages</li><li>Mobile-friendly layout</li><li>Quote enquiry form</li><li>Launch setup</li></ul><a class="btn" href="#quote">Request a Free Website Quote</a></article>
-        <article class="price reveal"><span class="kind">Optional</span><h3>Website Care</h3><div class="amt"><b data-price="care">£119</b><span>/month</span></div><ul><li>Backups</li><li>Technical updates for your site</li><li>Up to 1 hour of small changes per month</li></ul></article>
-        <article class="price reveal"><span class="kind">Optional</span><h3>Website Care Plus</h3><div class="amt"><b data-price="carePlus">£159</b><span>/month</span></div><ul><li>Everything in Website Care</li><li>Up to 2 hours of small changes per month</li></ul></article>
+  <section class="sec diff" id="why">
+    <div class="container diff-grid">
+      <div class="reveal">
+        <div class="eyebrow">Why us</div>
+        <h2>We understand the process <em>before we write code.</em></h2>
+        <p>Behind ROMANNO is hands-on experience in technical support, billing, tax documents and ERP. So every project starts by understanding how money and information move through your business.</p>
+        <div class="hero-actions"><a class="btn primary" href="#quote">Request a quote <span class="arr">→</span></a></div>
       </div>
-      <div class="price-notes reveal"><p>Payment: 50% when you hire us and 50% before launch. Care plans are optional and billed monthly.</p><p>Systems, apps, online booking and integrations are quoted separately. Domain, hosting and third-party tool costs are confirmed in your proposal.</p></div>
+      <div class="diff-list">
+        <div class="diff-item reveal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 19V5M4 19h16M8 15l3-4 3 2 4-6"/></svg></div><div><strong>Focused on business results</strong><span>Every deliverable answers one question: what does this save or sell?</span></div></div>
+        <div class="diff-item reveal"><div class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div><div><strong>Everything in your name</strong><span>Domain, hosting, accounts and code belong to you, not to us.</span></div></div>
+        <div class="diff-item reveal"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div><div><strong>Timeline and scope in writing</strong><span>A clear proposal of what's included, what isn't and when each part arrives.</span></div></div>
+        <div class="diff-item reveal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></svg></div><div><strong>Support after launch</strong><span>Changes, maintenance and new features on demand or on a monthly plan.</span></div></div>
+      </div>
     </div>
   </section>
+
+  <section class="quote"><div class="container reveal"><p>It's not just a nice-looking website. It's <em>taking the guesswork out of your process</em> and putting technology to work instead.</p></div></section>
 
   <section class="sec faq" id="faq" style="padding-top:0">
     <div class="container faq-grid">
-      <div class="reveal"><div class="eyebrow">FAQ</div><h2>Questions before you <em>request a quote.</em></h2><p class="muted">Have another question? Ask it in the form below.</p></div>
-      <div class="reveal"><details class="q"><summary>How does payment work?</summary><p>The website build is £549, paid in two parts: 50% when you hire us and 50% before your site goes live. The exact payment details are in your written proposal.</p></details><details class="q"><summary>Do I need my own domain?</summary><p>Your site should use a domain in your company&#x27;s name, such as a .co.uk. If you already have one, we use it. If not, we help you choose and register one. Domain costs are confirmed in your proposal before you pay anything.</p></details><details class="q"><summary>Where is my website hosted?</summary><p>We recommend a hosting option that suits a small business site and confirm any hosting cost in your proposal. The accounts are set up in your company&#x27;s name.</p></details><details class="q"><summary>Do I have to pay for website care?</summary><p>No. Website Care and Website Care Plus are optional. Website Care covers backups, technical updates for your site and up to one hour of small changes each month. Website Care Plus covers the same care with up to two hours of small changes.</p></details><details class="q"><summary>Can customers book online?</summary><p>Your website includes a simple quote enquiry form. Online booking, scheduling tools, payments and integrations with other software are quoted separately, so you only pay for them if you need them.</p></details><details class="q"><summary>Who will I work with?</summary><p>Romanno Tecnologia is a web studio based in Brazil. We work remotely with clients in other countries and handle your project in English, by email.</p></details></div>
+      <div class="reveal"><div class="eyebrow">FAQ</div><h2>What clients ask <em>before we start.</em></h2><p class="muted">Can't find your question? Add it to your quote request.</p></div>
+      <div class="reveal">
+        <details class="q"><summary>How much does a website or system cost?</summary><p>It depends on the scope, so a quote starts with a few questions about your project. You get a proposal with a fixed price, a timeline and what's included, with no surprise hourly billing. Your proposal states the price in pounds sterling and how to pay.</p></details>
+        <details class="q"><summary>How long does it take?</summary><p>A landing page usually takes 1 to 2 weeks and an online shop 2 to 4. Custom systems are planned in stages. The exact timeline is in your proposal.</p></details>
+        <details class="q"><summary>Can you work with a business outside Brazil?</summary><p>Yes. All our work is remote, with video calls and online progress updates, in English. We&#x27;re in São Paulo, Brazil: 3 hours behind London (4 during British Summer Time), so your afternoon is our morning. Calls are booked at a time that suits you.</p></details>
+        <details class="q"><summary>Do you issue invoices?</summary><p>Yes. You work with a registered company in Brazil, with a written contract and an invoice for every payment.</p></details>
+        <details class="q"><summary>Will the domain and code be in my name?</summary><p>Yes. The domain, hosting, platform accounts and code repository are set up in your company's name. At the end you receive all access details and documentation.</p></details>
+        <details class="q"><summary>What happens after launch?</summary><p>A period of adjustments is included. After that, maintenance and new features can be added on demand or on a monthly plan.</p></details>
+      </div>
     </div>
   </section>
 
   <section class="sec quote-sec" id="quote">
     <div class="container quote-box">
       <div class="reveal">
-        <div class="eyebrow">Free website quote</div>
-        <h2>Request a free <em>website quote.</em></h2>
-        <p class="muted">Tell us about your cleaning company. We&#x27;ll reply by email with any questions or a quote for a new website or a redesign.</p>
+        <div class="eyebrow">Request a quote</div>
+        <h2>Tell us what you need. <em>We'll map out the way.</em></h2>
+        <p class="muted">It takes 2 minutes. We reply by email within 2 working days, with no obligation.</p>
         <ul class="contact-list">
           <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg><a data-email href="mailto:contato@romanno.com.br">contato@romanno.com.br</a></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Based in Brazil · serving clients remotely</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><span>Reply within 2 working days</span></li>
         </ul>
       </div>
       <div class="quote-form reveal">
         <form id="quoteForm" novalidate>
+          <fieldset style="border:0;margin:0 0 20px;padding:0"><legend class="field" style="padding:0"><span style="display:block;color:var(--ink2);font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;margin:0 0 10px">What do you need? <small style="text-transform:none;letter-spacing:0;font-weight:300;color:var(--gray)">(choose any)</small></span></legend>
+            <div class="choices"><div class="choice"><input type="checkbox" id="s0" name="services" value="Website or landing page"><label for="s0">Website or landing page</label></div><div class="choice"><input type="checkbox" id="s1" name="services" value="Brand identity"><label for="s1">Brand identity</label></div><div class="choice"><input type="checkbox" id="s2" name="services" value="E-commerce"><label for="s2">Online shop</label></div><div class="choice"><input type="checkbox" id="s3" name="services" value="Web system"><label for="s3">Web system</label></div><div class="choice"><input type="checkbox" id="s4" name="services" value="AI automation"><label for="s4">AI automation</label></div><div class="choice"><input type="checkbox" id="s5" name="services" value="Support and maintenance"><label for="s5">Support and maintenance</label></div></div>
+          </fieldset>
           <div class="grid2">
             <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required><span class="msg" aria-live="polite"></span></div>
             <div class="field"><label for="f-email">Work email</label><input id="f-email" name="email" type="email" autocomplete="email" placeholder="name@yourcompany.co.uk" required><span class="msg" aria-live="polite"></span></div>
-            <div class="field"><label for="f-company">Company name</label><input id="f-company" name="company" autocomplete="organization" placeholder="Your cleaning company" required><span class="msg" aria-live="polite"></span></div>
+            <div class="field"><label for="f-company">Company name</label><input id="f-company" name="company" autocomplete="organization" required><span class="msg" aria-live="polite"></span></div>
             <div class="field"><label for="f-city">Town or city</label><input id="f-city" name="city" autocomplete="address-level2" placeholder="London" required><span class="msg" aria-live="polite"></span></div>
             <div class="field full"><label for="f-website">Current website <small>(optional)</small></label><input id="f-website" name="website" inputmode="url" autocomplete="url" placeholder="yourcompany.co.uk"><span class="msg" aria-live="polite"></span></div>
-            <div class="field full"><label for="f-project">Tell us about your project</label><textarea id="f-project" name="project" placeholder="What you clean, which areas you cover, and whether you need a new website or a redesign." required></textarea><span class="msg" aria-live="polite"></span></div>
+            <div class="field full"><label for="f-project">Tell us about your project</label><textarea id="f-project" name="project" placeholder="What your business does, what you need and any deadline." required></textarea><span class="msg" aria-live="polite"></span></div>
           </div>
           <div class="hp" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden"><label>Leave this empty<input type="text" name="_hp" tabindex="-1" autocomplete="off"></label></div>
           <div class="form-foot">
-            <small>We only use these details to reply to your enquiry. <a href="../politica-de-privacidade.html" hreflang="pt-BR" style="text-decoration:underline">Privacy policy (in Portuguese)</a></small>
-            <button class="btn primary" type="submit">Send my website quote request</button>
+            <small>We only use these details to reply to your enquiry. <a href="privacy/" style="text-decoration:underline">Privacy policy</a></small>
+            <button class="btn primary" type="submit">Send my quote request</button>
           </div>
           <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
         </form>
@@ -182,14 +389,17 @@
     <div class="footer-top">
       <div>
         <a class="brand" href="./" style="color:#fff"><svg class="brand-mark" viewBox="252 195 360 360" fill="none" aria-hidden="true"><circle cx="432" cy="375" r="167" stroke="#B8BEC2" stroke-width="8"/><circle cx="551" cy="255" r="13" fill="currentColor"/><g stroke="currentColor" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"><path d="M376 287V461"/><path d="M376 287H457L495 325V339L457 386H376"/><path d="M457 386L485 444"/></g><g fill="currentColor"><circle cx="376" cy="287" r="17"/><circle cx="376" cy="462" r="17"/><circle cx="374" cy="387" r="11"/><circle cx="495" cy="337" r="13"/></g><circle cx="493" cy="462" r="14" stroke="currentColor" stroke-width="9"/></svg><span class="brand-text"><b>ROMANNO</b><small>Tecnologia</small></span></a>
-        <p class="footer-tag">Websites for cleaning companies, built remotely from Brazil.</p>
+        <p class="footer-tag">Websites, systems and automation for businesses.</p>
       </div>
-      <div><h4>This page</h4><ul><li><a href="#included">What's included</a></li><li><a href="demo/">Sample website</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#faq">FAQ</a></li><li><a href="#quote">Request a Free Website Quote</a></li></ul></div>
-      <div><h4>Regions</h4><ul><li><a href="../en-us/" hreflang="en-US">United States</a></li><li><a href="../en-gb/" hreflang="en-GB">United Kingdom</a></li><li><a href="../" hreflang="pt-BR" lang="pt-BR">Brasil</a></li></ul></div>
-      <div><h4>Contact</h4><ul><li><a data-email href="mailto:contato@romanno.com.br">contato@romanno.com.br</a></li><li><a href="https://linkedin.com/in/gustavoromanno" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
+      <div><h4>Services</h4><ul><li><a href="./#services">Websites and landing pages</a></li><li><a href="./#services">Brand identity</a></li><li><a href="./#services">E-commerce</a></li><li><a href="./#services">Web systems</a></li><li><a href="./#services">AI automation</a></li><li><a href="./cleaning-websites/">Websites for cleaning companies</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="./#work">Our work</a></li><li><a href="./#process">How we work</a></li><li><a href="./#faq">FAQ</a></li><li><a href="./#quote">Request a quote</a></li><li><a href="./privacy/">Privacy policy</a></li></ul></div>
+      <div><h4>Regions</h4><ul><li><a href="../en-us/" hreflang="en-US">United States</a></li><li><a href="../en-gb/" hreflang="en-GB">United Kingdom</a></li><li><a href="../" hreflang="pt-BR" lang="pt-BR">Brasil</a></li><li><a data-email href="mailto:contato@romanno.com.br">contato@romanno.com.br</a></li></ul></div>
     </div>
-    <div class="footer-bottom"><span class="legal">© <span data-year>2026</span> Romanno Tecnologia, a trading name of GUSTAVO HENRIQUE SILVA ROMANO LTDA — registered in Brazil (CNPJ 64.518.482/0001-59).</span><span>Based in Brazil · serving clients internationally</span></div>
+    <div class="footer-bottom"><span class="legal">© <span data-year>2026</span> Romanno Tecnologia, a trading name of GUSTAVO HENRIQUE SILVA ROMANO LTDA — registered in Brazil (CNPJ 64.518.482/0001-59) · <a href="./privacy/">Privacy</a></span><span>São Paulo, Brazil · serving clients worldwide, remotely</span></div>
   </div>
 </footer>
+
+<script src="../assets/vendor/three.min.js" defer></script>
+<script src="../assets/js/hero3d.js" defer></script>
 </body>
 </html>

@@ -125,3 +125,21 @@
   .region summary .rl{display:none}
   .form-foot .btn{width:100%}
 }
+
+/* política de privacidade em inglês */
+.legal-doc{max-width:860px}
+.legal-doc h2{font-size:24px;font-weight:400;margin:40px 0 12px}
+.legal-doc p,.legal-doc li{color:var(--ink2);font-size:15.5px;line-height:1.75}
+.legal-doc ul{padding-left:20px}
+.legal-doc a{text-decoration:underline}
+.tbl-wrap{overflow-x:auto;margin:14px 0;border:1px solid var(--line);border-radius:14px}
+.tbl-wrap table{width:100%;min-width:640px;border-collapse:collapse;font-size:14px}
+.tbl-wrap th,.tbl-wrap td{text-align:left;vertical-align:top;padding:12px 14px;border-bottom:1px solid var(--mist)}
+.tbl-wrap th{background:var(--paper);font-weight:500}
+.tbl-wrap tr:last-child td{border-bottom:0}
+/* checkboxes de serviços no formulário geral */
+.quote-form .choices{grid-template-columns:repeat(3,minmax(0,1fr))}
+.quote-form .choice label{min-height:52px;font-size:13.5px}
+@media(max-width:640px){.quote-form .choices{grid-template-columns:1fr 1fr}}
+/* lista "more than a page builder": marcador de check em vez do "!" do original */
+.builder-list li:before{content:"✓";color:var(--green);background:var(--mist)}
