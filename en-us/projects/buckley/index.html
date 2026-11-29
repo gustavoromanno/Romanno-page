@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en-US" data-region="us">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Buckley — Project by Romanno Tecnologia</title>
+<link rel="canonical" href="https://romanno.com.br/en-us/projects/buckley/">
+<link rel="alternate" hreflang="pt-BR" href="https://romanno.com.br/projetos/buckley.html">
+<link rel="alternate" hreflang="en-US" href="https://romanno.com.br/en-us/projects/buckley/">
+<link rel="alternate" hreflang="en-GB" href="https://romanno.com.br/en-gb/projects/buckley/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Romanno Tecnologia">
+<meta property="og:title" content="Buckley — Project by Romanno Tecnologia">
+<meta property="og:description" content="Buckley: a finance app that organizes your money, shows how much you can spend per day and warns you before every bill is due. Personal and business finances in the same app. Built by Romanno Tecnologia.">
+<meta property="og:url" content="https://romanno.com.br/en-us/projects/buckley/">
+<meta property="og:image" content="https://romanno.com.br/assets/img/og/buckley.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="1200">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Buckley: a finance app that organizes your money, shows how much you can spend per day and warns you before every bill is due. Personal and business finances in the same app. Built by Romanno Tecnologia.">
+<meta name="theme-color" content="#1C3B2E">
+<link rel="icon" href="../../../assets/img/monograma.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--papel:#F6F7F6;--carta:#fff;--tinta:#111;--tinta2:#4F4F4F;--tinta3:#6B6B6B;--linha:#E4E6E4;--cofre:#1C3B2E;--cofre2:#25503F;--suave:#E7EDE9;--destaque:#2F7A5C}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--papel);color:var(--tinta);font-family:"Jost",Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;height:auto;display:block}
+.wrap{width:min(1180px,calc(100% - 48px));margin:auto}
+.demo-bar{background:var(--cofre);color:#DCE5E0;font-size:12.5px;text-align:center;padding:9px 16px}
+.demo-bar a{color:#fff;text-decoration:underline;text-underline-offset:3px;margin-left:8px}
+header{position:sticky;top:0;z-index:20;background:rgba(246,247,246,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--linha)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:20px}
+.brand img{width:34px;height:34px;border-radius:9px}
+.nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;font-size:14.5px;color:var(--tinta2)}
+.nav ul a:hover{color:var(--tinta)}
+.btn{display:inline-flex;align-items:center;gap:10px;height:48px;padding:0 24px;border-radius:999px;background:var(--cofre);color:#fff;font-weight:500;font-size:15px;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-2px);background:var(--cofre2);box-shadow:0 12px 26px rgba(28,59,46,.25)}
+.btn.ghost{background:transparent;color:var(--cofre);border:1px solid var(--cofre)}
+.btn.ghost:hover{background:var(--suave);box-shadow:none}
+.btn.light{background:#fff;color:var(--cofre)}
+.btn.light:hover{background:var(--suave)}
+.hero{padding:80px 0 90px}
+.hero-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.status{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;border:1px solid var(--linha);background:#fff;color:var(--cofre);font-size:13px;font-weight:500}
+.status i{width:7px;height:7px;border-radius:50%;background:var(--destaque);box-shadow:0 0 0 4px rgba(47,122,92,.18)}
+.hero h1{font-weight:600;font-size:clamp(40px,4.8vw,64px);line-height:1.05;letter-spacing:-.02em;margin:22px 0 0}
+.hero h1 em{font-style:normal;color:var(--destaque)}
+.hero p{max-width:520px;margin:22px 0 0;color:var(--tinta2);font-size:18px;font-weight:300}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.browser{border-radius:14px;overflow:hidden;background:#fff;border:1px solid var(--linha);box-shadow:0 30px 70px -20px rgba(17,17,17,.3)}
+.browser-bar{display:flex;align-items:center;gap:6px;padding:10px 14px;background:#ECEFED;border-bottom:1px solid var(--linha)}
+.browser-bar i{width:9px;height:9px;border-radius:50%;background:#CBD3CE}
+.browser-bar span{margin-left:10px;flex:1;max-width:260px;padding:3px 12px;border-radius:99px;background:#fff;color:var(--tinta3);font-size:12px}
+section{padding:100px 0}
+.head{max-width:680px;margin:0 auto 52px;text-align:center}
+.kicker{color:var(--destaque);font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+.head h2,.split h2{font-weight:600;font-size:clamp(30px,3.2vw,46px);line-height:1.1;letter-spacing:-.02em;margin:14px 0 0}
+.head p,.split p.lead{color:var(--tinta2);font-size:17px;font-weight:300;margin:16px 0 0}
+.white{background:#fff}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.feat{padding:28px;border-radius:20px;background:var(--papel);border:1px solid var(--linha)}
+.icone{width:44px;height:44px;border-radius:13px;background:var(--suave);color:var(--cofre);display:grid;place-items:center;margin-bottom:16px}
+.icone svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.feat h3{font-weight:600;font-size:19px;margin:0 0 8px}
+.feat p{margin:0;color:var(--tinta2);font-weight:300;font-size:15.5px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.split ul{margin:22px 0 0;padding:0;list-style:none;display:grid;gap:12px;color:var(--tinta2);font-size:16px}
+.split li{display:flex;gap:12px}
+.split li:before{content:"✓";color:var(--destaque);font-weight:600}
+.shot{border-radius:24px;overflow:hidden}
+.tech{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.tech span{padding:8px 16px;border-radius:99px;background:#fff;border:1px solid var(--linha);font-size:14px;color:var(--tinta2)}
+.cta{padding:0 0 100px}
+.cta-box{border-radius:28px;padding:60px;text-align:center;color:#fff;background:radial-gradient(circle at 85% 0%,rgba(124,195,162,.28),transparent 45%),var(--cofre)}
+.cta-box h2{font-weight:600;font-size:clamp(28px,3vw,42px);margin:0;letter-spacing:-.02em}
+.cta-box p{color:#C9D6CF;max-width:520px;margin:14px auto 0;font-weight:300}
+.cta-box .actions{justify-content:center}
+.cta-box .btn.ghost{color:#fff;border-color:rgba(255,255,255,.4)}
+.cta-box .btn.ghost:hover{background:rgba(255,255,255,.08)}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.plan{padding:28px;border-radius:22px;border:1px solid var(--linha);background:#fff}
+.plan.main{background:var(--cofre);border-color:var(--cofre);color:#fff}
+.plan h3{margin:0;font-size:19px;font-weight:600}
+.plan .pv{font-size:34px;font-weight:600;margin:10px 0 16px;letter-spacing:-.02em}
+.plan .pv small{font-size:14px;font-weight:400;opacity:.75}
+.plan ul{margin:0;padding:0;list-style:none;display:grid;gap:10px;font-size:15px;color:var(--tinta2)}
+.plan.main ul{color:#DCE5E0}
+.plan li{display:flex;gap:10px}
+.plan li:before{content:"✓";color:var(--destaque);font-weight:600}
+.plan.main li:before{color:#8FD3AE}
+footer{border-top:1px solid var(--linha);padding:28px 0;font-size:13px;color:var(--tinta3)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:var(--tinta);font-weight:500}
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .8s,transform .8s}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}}
+@media(max-width:1000px){
+  .nav ul{display:none}
+  .hero-grid,.split{grid-template-columns:1fr;gap:44px}
+  .features{grid-template-columns:1fr 1fr}
+  .split .shot{order:2}
+  .plans{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+  .wrap{width:calc(100% - 32px)}
+  section{padding:72px 0}
+  .hero{padding:52px 0 64px}
+  .nav .btn{height:40px;padding:0 16px;font-size:14px}
+  .actions .btn{flex:1;justify-content:center}
+  .features{grid-template-columns:1fr}
+  .cta-box{padding:44px 22px}
+}
+</style>
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+
+<div class="demo-bar">Project built by ROMANNO. <a href="../../">← Back to portfolio</a><span style="margin-left:14px;white-space:nowrap"><a href="../../../projetos/buckley.html" hreflang="pt-BR" lang="pt-BR">Português</a> · <a href="../../../en-gb/projects/buckley/" hreflang="en-GB">English (UK)</a></span></div>
+
+<header>
+  <div class="wrap nav">
+    <div class="brand"><img src="../../../assets/img/buckley/logo.svg" alt="" width="34" height="34">Buckley</div>
+    <ul><li><a href="#recursos">Features</a></li><li><a href="#empresa">Personal and business</a></li><li><a href="#planos">Plans</a></li><li><a href="#tecnologia">Technology</a></li></ul>
+    <a class="btn" href="https://www.buckley.com.br/" target="_blank" rel="noopener">Visit the site ↗</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="rv">
+        <span class="status"><i></i>Live · buckley.com.br</span>
+        <h1>No more surprises <em>at the end of the month.</em></h1>
+        <p>The app that organizes your money and shows how much you can spend. Electricity bill, card statement, car payment: Buckley warns you before each one is due. Free to start, on phone and computer. Built for the Brazilian market, in Portuguese.</p>
+        <div class="actions">
+          <a class="btn" href="https://www.buckley.com.br/" target="_blank" rel="noopener">Visit the Buckley website ↗</a>
+          <a class="btn ghost" href="#recursos">See features</a>
+        </div>
+      </div>
+      <div class="browser rv">
+        <div class="browser-bar"><i></i><i></i><i></i><span>buckley.com.br</span></div>
+        <img src="../../../assets/img/buckley/site-buckley.jpg" alt="Buckley home page with the app overview: end-of-month forecast, how much you can spend per day and the monthly limit" width="1600" height="1000">
+      </div>
+    </div>
+  </section>
+
+  <section id="recursos" class="white">
+    <div class="wrap">
+      <div class="head rv"><div class="kicker">Features</div><h2>From a coffee to a car loan.</h2><p>What Buckley does for its users every month, on phone and computer.</p></div>
+      <div class="features">
+        <div class="feat rv"><div class="icone"><svg viewBox="0 0 24 24"><path d="M12 3v18M17 7H9.5a3 3 0 0 0 0 6h5a3 3 0 0 1 0 6H6"/></svg></div><h3>How much you can spend per day</h3><p>What should be left at the end of the month, after the bills still to come, divided by the days remaining.</p></div>
+        <div class="feat rv"><div class="icone"><svg viewBox="0 0 24 24"><path d="M5 21V4h11l-2 4 2 4H5"/></svg></div><h3>Monthly limit</h3><p>Set how much you want to spend in total and track how much has gone. If you go over, the app shows by how much.</p></div>
+        <div class="feat rv"><div class="icone"><svg viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 9.5h19M6 15h4"/></svg></div><h3>Card statements in the right month</h3><p>Card closing dates, installment purchases, refunds and the statement payment taken from the account you choose.</p></div>
+        <div class="feat rv"><div class="icone"><svg viewBox="0 0 24 24"><path d="M12 3v11"/><path d="m8 10 4 4 4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg></div><h3>Bank statements without rework</h3><p>Import your bank's CSV or XLSX file. Entries already recorded are recognized, and one Pix transfer can pay several bills.</p></div>
+        <div class="feat rv"><div class="icone"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M8 2v4M16 2v4M3 10h18"/><path d="m9 15 2 2 4-4"/></svg></div><h3>Bills to pay</h3><p>What's overdue, what's due this week and the month's calendar, marked as paid in one tap.</p></div>
+        <div class="feat rv"><div class="icone"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><path d="M16.5 5.5a3.2 3.2 0 0 1 0 6"/><path d="M18 14.8c2 .7 3.5 2.6 3.5 5.2"/></svg></div><h3>Split expenses</h3><p>Groups for the house, a trip or a night out, with the fewest payments to settle up.</p></div>
+        <div class="feat rv"><div class="icone"><svg viewBox="0 0 24 24"><path d="M3.5 16.5 9.5 10.5l3.5 3.5 7-7"/><path d="M15.5 7h5v5"/></svg></div><h3>Installments and recurring bills</h3><p>Split into installments or repeat monthly, weekly, every two weeks or yearly. A salary with deductions shows the net amount.</p></div>
+        <div class="feat rv"><div class="icone"><svg viewBox="0 0 24 24"><path d="M4 8.5h13M13.5 5l3.5 3.5-3.5 3.5"/><path d="M20 15.5H7M10.5 12 7 15.5l3.5 3.5"/></svg></div><h3>Loans</h3><p>What you lent and what you borrowed, what's left and the installments under “To pay”.</p></div>
+        <div class="feat rv"><div class="icone"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="11" cy="12" r="3.4"/><path d="M18 9v6"/></svg></div><h3>Investments and savings goals</h3><p>Portfolio position, amount invested and returns; savings goals with a goal and a deadline inside your accounts.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="empresa">
+    <div class="wrap split">
+      <div class="rv">
+        <div class="kicker">Personal + Business plan</div>
+        <h2>Personal and business in the same app, kept apart.</h2>
+        <ul>
+          <li>Up to four business profiles, each with a Brazilian company number (CNPJ) and its own accounts and cards.</li>
+          <li>Money moved from personal to business shows on both sides, recorded only once.</li>
+          <li>The transfer counts as neither spending nor revenue.</li>
+          <li>Reports show everything combined or each profile separately.</li>
+        </ul>
+      </div>
+      <div class="shot rv"><img src="../../../assets/img/buckley/card-empresa.jpg" alt="Buckley screen with an R$ 2,000 transfer from the personal account to the business account, recorded once" width="1000" height="440" loading="lazy"></div>
+    </div>
+  </section>
+
+  <section id="planos" class="white">
+    <div class="wrap">
+      <div class="head rv"><div class="kicker">Plans</div><h2>Start free. Change plans any time.</h2><p>Every new account starts with 7 days of full access. Cancel any time in the app. Prices in Brazilian reais (R$).</p></div>
+      <div class="plans">
+        <div class="plan rv"><h3>Free</h3><div class="pv">R$ 0</div><ul><li>3 accounts and 2 cards</li><li>1 group for splitting expenses</li><li>Budgets in 3 categories and 5 automatic rules</li><li>Daily spending, monthly limit and statement import</li></ul></div>
+        <div class="plan main rv"><h3>Personal</h3><div class="pv">R$ 19,90 <small>/month</small></div><ul><li>Everything in Free</li><li>Unlimited accounts, cards and groups</li><li>Unlimited budgets and rules</li><li>Export statements to Excel</li></ul></div>
+        <div class="plan rv"><h3>Personal + Business</h3><div class="pv">R$ 39,90 <small>/month</small></div><ul><li>Everything in Personal</li><li>Up to 4 business profiles (CNPJ)</li><li>Transfers between personal and business</li><li>Reports combining profiles</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tecnologia">
+    <div class="wrap">
+      <div class="head rv"><div class="kicker">Technology</div><h2>Built to last.</h2><p>One app, installed from the browser on iPhone, Android, Windows and Mac, with no app store. Behind it is an API whose money rules are covered by automated tests.</p></div>
+      <div class="tech rv"><span>Java 21</span><span>Spring Boot</span><span>PostgreSQL</span><span>Flyway</span><span>PWA</span><span>Automated tests</span><span>Daily backups</span></div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap">
+      <div class="cta-box rv">
+        <h2>See Buckley in action.</h2>
+        <p>The official website, in Portuguese, has every feature, step-by-step install guides and access to the app.</p>
+        <div class="actions">
+          <a class="btn light" href="https://www.buckley.com.br/" target="_blank" rel="noopener">Visit the Buckley website ↗</a>
+          <a class="btn ghost" href="../../">Back to portfolio</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap"><span>Buckley · project built by <a href="../../">ROMANNO</a>.</span><span>© 2026 ROMANNO · CNPJ 64.518.482/0001-59 · <a href="../../privacy/">Privacy</a></span></div>
+</footer>
+
+<script>
+(function(){var els=document.querySelectorAll(".rv");if(!("IntersectionObserver" in window)){els.forEach(function(e){e.classList.add("in")});return}
+var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.1});els.forEach(function(e){io.observe(e)})})();
+</script>
+</body>
+</html>
