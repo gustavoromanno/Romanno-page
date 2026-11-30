@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gustavo Romano · Portfólio · Romanno Tecnologia</title>
+<meta name="description" content="Portfólio de Gustavo Romano, fundador da Romanno Tecnologia: aplicativos, sistemas web, CRM, dashboards, sites e identidade visual.">
+<meta name="theme-color" content="#0B1310">
+<link rel="canonical" href="https://romanno.com.br/portfolio/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Romanno Tecnologia">
+<meta property="og:title" content="Gustavo Romano · Portfólio">
+<meta property="og:description" content="Aplicativos, sistemas web, CRM, dashboards, sites e identidade visual. Do rascunho ao ar.">
+<meta property="og:url" content="https://romanno.com.br/portfolio/">
+<meta property="og:image" content="https://romanno.com.br/assets/img/portfolio/buckley-pronto.jpg">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="icon" href="../assets/img/monograma.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet">
+<style>
+/* Portfólio pessoal: escuro, verde Romanno, títulos condensados. Efeitos: enxame de cursores no fundo,
+   seções que se montam a partir do rascunho (caixas com medidas) e comparação rascunho × pronto. */
+:root{
+  --bg:#0A120F; --bg2:#0F1B16; --card:#13221C; --line:#22362D; --line2:#2E4A3E;
+  --fg:#F1F5F2; --muted:#9DB0A6; --dim:#6F857A;
+  --green:#3FBF8A; --green2:#7CC3A2; --deep:#1C3B2E; --wire:#5FB3FF;
+  --display:"Anton",Impact,"Arial Narrow",sans-serif; --body:"Jost",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{width:min(1240px,calc(100% - 64px));margin:auto}
+#swarm{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+main,header,footer{position:relative;z-index:1}
+:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+
+/* topo */
+header{position:sticky;top:0;z-index:20;background:rgba(10,18,15,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(46,74,62,.5)}
+.nav{height:64px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:600;letter-spacing:.24em;font-size:14px}
+.logo svg{width:28px;height:28px;color:var(--green)}
+.menu{display:flex;gap:28px;font-size:14px;color:var(--muted)}
+.menu a{position:relative;padding:6px 0}
+.menu a:hover,.menu a.on{color:var(--fg)}
+.menu a.on:before{content:"";position:absolute;left:-12px;top:50%;width:6px;height:6px;margin-top:-3px;border-radius:50%;background:var(--green)}
+.talk{font-size:14px;font-weight:500;display:inline-flex;gap:8px;align-items:center}
+.talk span{color:var(--green)}
+
+/* hero */
+.hero{min-height:calc(100vh - 64px);display:flex;align-items:center;padding:40px 0 30px;position:relative;overflow:hidden}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1fr 1fr 220px;align-items:center;gap:24px}
+.giant{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);font-family:var(--display);font-size:clamp(120px,21vw,330px);line-height:.85;letter-spacing:-.01em;color:var(--deep);white-space:nowrap;z-index:0;user-select:none}
+.giant span{color:transparent;-webkit-text-stroke:2px var(--line2)}
+.photo{position:relative;z-index:1;grid-column:2;justify-self:center;width:min(440px,100%)}
+.photo img{width:100%;filter:drop-shadow(0 30px 60px rgba(0,0,0,.6));-webkit-mask-image:linear-gradient(#000 74%,transparent),linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(#000 74%,transparent),linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-composite:intersect}
+.photo:after{content:"";position:absolute;inset:auto 10% 8% 10%;height:40%;background:radial-gradient(ellipse at center,rgba(63,191,138,.35),transparent 70%);z-index:-1;filter:blur(20px)}
+.intro{position:relative;z-index:2;grid-column:1;grid-row:1}
+.eyebrow{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--green2)}
+.hello{font-family:var(--body);font-style:italic;font-weight:300;font-size:30px;color:var(--green2);margin:16px 0 0}
+.name{font-family:var(--display);font-size:clamp(54px,6vw,88px);line-height:.9;margin:2px 0 0;text-transform:uppercase}
+.name i{font-style:normal;color:var(--green)}
+.role{margin:14px 0 0;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--green)}
+.bio{margin:14px 0 0;color:var(--muted);max-width:380px;font-weight:300}
+.btn{display:inline-flex;align-items:center;gap:10px;margin-top:24px;height:48px;padding:0 22px;border-radius:999px;background:var(--green);color:#07120D;font-weight:600;font-size:14px;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(63,191,138,.3)}
+.btn.ghost{background:transparent;color:var(--fg);border:1px solid var(--line2);margin-left:8px}
+.stats{grid-column:3;grid-row:1;position:relative;z-index:2;display:grid;gap:22px}
+.stat b{display:block;font-family:var(--display);font-size:54px;line-height:1;color:var(--green)}
+.stat span{display:block;margin-top:4px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.tagline{margin:0 0 6px;font-size:13px;color:var(--muted);max-width:200px}
+.status{display:inline-flex;align-items:center;gap:8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--green2)}
+.status i{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(63,191,138,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(63,191,138,0)}100%{box-shadow:0 0 0 0 rgba(63,191,138,0)}}
+
+/* seções */
+section.blk{padding:110px 0;position:relative}
+.kick{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--dim)}
+.kick b{color:var(--green);font-weight:500}
+.h2{font-family:var(--display);font-size:clamp(40px,5.2vw,76px);line-height:.95;text-transform:uppercase;margin:12px 0 0}
+.h2 em{font-style:normal;color:var(--green)}
+.lead{color:var(--muted);font-weight:300;max-width:560px;margin:16px 0 0}
+.sechead{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+
+/* projetos */
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:34px 0 26px}
+.filters button{font:inherit;font-size:13px;color:var(--muted);background:transparent;border:1px solid var(--line);border-radius:999px;padding:8px 16px;cursor:pointer;transition:.2s}
+.filters button:hover{color:var(--fg);border-color:var(--line2)}
+.filters button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#07120D;font-weight:500}
+.projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;grid-auto-flow:dense}
+.proj.wide{grid-column:span 2}
+.proj.wide .im{aspect-ratio:16/8.4}
+.proj{display:flex;flex-direction:column;border-radius:16px;overflow:hidden;background:var(--card);border:1px solid var(--line);transition:transform .3s,border-color .3s}
+.proj:hover{transform:translateY(-4px);border-color:var(--line2)}
+.proj .im{aspect-ratio:16/10;flex:1 1 auto;min-height:0;overflow:hidden;background:#0B1612}
+.proj .im img{width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .6s}
+.proj:hover .im img{transform:scale(1.04)}
+.proj .meta{display:flex;gap:14px;align-items:baseline;padding:16px 18px 18px}
+.proj .n{font-family:var(--display);font-size:32px;line-height:1;color:var(--green)}
+.proj h3{margin:0;font-size:17px;font-weight:500}
+.proj small{display:block;color:var(--dim);font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin-top:2px}
+.proj .go{margin-left:auto;color:var(--dim)}
+.proj[hidden]{display:none}
+.tools{margin-top:56px;padding-top:24px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.tools .kick{margin-right:12px}
+.tools span{font-size:13px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:6px 14px}
+
+/* rascunho × pronto */
+.draft{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.compare{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line2);aspect-ratio:16/10;cursor:ew-resize;user-select:none;touch-action:pan-y;background:#0B1612}
+.compare img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
+.compare .top{clip-path:inset(0 0 0 var(--x,50%))}
+.compare .handle{position:absolute;top:0;bottom:0;left:var(--x,50%);width:2px;background:var(--green);transform:translateX(-1px)}
+.compare .handle:after{content:"⇆";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;background:var(--green);color:#07120D;display:grid;place-items:center;font-size:18px;font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.5)}
+.compare .lbl{position:absolute;top:12px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:rgba(10,18,15,.8);color:var(--muted)}
+.compare .l1{left:12px}.compare .l2{right:12px;color:var(--green)}
+.compare input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.hint{margin-top:12px;font-size:12px;color:var(--dim);letter-spacing:.12em;text-transform:uppercase;display:flex;justify-content:space-between}
+
+/* sobre */
+.about{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:start}
+.about p.txt{color:var(--muted);font-weight:300;margin:16px 0 0}
+.cols{display:grid;grid-template-columns:1fr 1fr 260px;gap:28px;margin-top:48px}
+.col h4{margin:0 0 14px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:500}
+.edu b{display:block;font-weight:500}
+.edu small{color:var(--dim)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.chips span{font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:4px 9px}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.steps li{display:grid;grid-template-columns:34px 1fr;gap:10px}
+.steps b{font-family:var(--display);font-size:22px;color:var(--green);line-height:1.1}
+.steps strong{display:block;font-weight:500;font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+.steps span{color:var(--muted);font-size:13.5px}
+.quote{border-radius:16px;padding:26px;background:linear-gradient(160deg,var(--deep),#10261C);border:1px solid var(--line2);position:relative}
+.quote:before{content:"“";font-family:var(--display);font-size:64px;line-height:.6;color:var(--green);display:block;margin-bottom:10px}
+.quote p{margin:0;font-size:19px;line-height:1.35}
+.quote small{display:block;margin-top:18px;font-style:italic;color:var(--green2)}
+
+/* trajetória */
+.timeline{display:grid;grid-template-columns:1.4fr .6fr;gap:56px;margin-top:40px}
+details.job{border-top:1px solid var(--line);padding:18px 0}
+details.job:last-child{border-bottom:1px solid var(--line)}
+details.job summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:130px 1fr 24px;gap:16px;align-items:baseline}
+details.job summary::-webkit-details-marker{display:none}
+details.job .when{font-size:12px;color:var(--dim);letter-spacing:.08em}
+details.job[open] .when{color:var(--green)}
+details.job h3{margin:0;font-size:18px;font-weight:500}
+details.job h3 small{display:block;font-size:13px;color:var(--dim);font-weight:400}
+details.job .pm{color:var(--green);font-size:20px;line-height:1;transition:transform .2s}
+details.job[open] .pm{transform:rotate(45deg)}
+details.job ul{margin:12px 0 0 146px;padding:0;list-style:none;display:grid;gap:6px;color:var(--muted);font-size:14.5px;font-weight:300}
+details.job li:before{content:"— ";color:var(--green)}
+.live h4{font-family:var(--display);font-size:42px;line-height:.95;text-transform:uppercase;margin:0 0 18px}
+.live h4 em{font-style:normal;color:var(--green)}
+.live a{display:grid;grid-template-columns:34px 1fr 18px;gap:8px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+.live a b{font-family:var(--display);color:var(--green);font-size:20px}
+.live a span small{display:block;color:var(--dim);font-size:12px}
+
+/* contato */
+.contact{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center}
+.contact .h2{font-size:clamp(48px,6.5vw,96px)}
+.links{display:grid;gap:10px}
+.links a{display:flex;justify-content:space-between;align-items:center;padding:16px 18px;border:1px solid var(--line);border-radius:12px;transition:.2s}
+.links a:hover{border-color:var(--green);background:rgba(63,191,138,.06)}
+.links a small{color:var(--dim);display:block;font-size:12px}
+footer{border-top:1px solid var(--line);padding:26px 0;font-size:12.5px;color:var(--dim)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* montagem a partir do rascunho */
+.js .build [data-wire]{opacity:0;transition:opacity .6s ease}
+.js .build.built [data-wire]{opacity:1}
+.wirelayer{position:absolute;inset:0;pointer-events:none;z-index:3}
+.wbox{position:absolute;border:1px solid var(--wire);background:rgba(95,179,255,.05);opacity:0;transform:scale(.96);transition:opacity .35s ease,transform .35s ease}
+.wbox.on{opacity:1;transform:none}
+.wbox i{position:absolute;left:50%;bottom:-9px;transform:translateX(-50%);font:600 9px/1 var(--body);letter-spacing:.04em;color:#fff;background:var(--wire);padding:2px 5px;border-radius:3px;white-space:nowrap;font-style:normal}
+.wbox:before,.wbox:after{content:"";position:absolute;width:5px;height:5px;background:#fff;border:1px solid var(--wire)}
+.wbox:before{left:-3px;top:-3px}.wbox:after{right:-3px;bottom:-3px}
+.wirelayer.out .wbox{opacity:0;transition:opacity .5s ease}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .build [data-wire]{opacity:1}}
+@media(max-width:1020px){
+  .menu{display:none}
+  .hero .wrap{grid-template-columns:1fr;text-align:left}
+  .photo{grid-column:1;grid-row:1;width:min(340px,80%)}
+  .intro{grid-row:2}
+  .stats{grid-column:1;grid-row:3;grid-template-columns:repeat(3,1fr)}
+  .tagline{grid-column:1/-1}
+  .projects{grid-template-columns:1fr 1fr}
+  .proj.wide{grid-column:span 2}
+  .draft,.about,.timeline,.contact{grid-template-columns:1fr;gap:40px}
+  .cols{grid-template-columns:1fr 1fr}
+  .quote{grid-column:1/-1}
+}
+@media(max-width:640px){
+  .wrap{width:calc(100% - 32px)}
+  section.blk{padding:80px 0}
+  .projects,.cols{grid-template-columns:1fr}
+  .proj.wide{grid-column:auto}
+  .proj.wide .im{aspect-ratio:16/10}
+  .stats{gap:12px}.stat b{font-size:40px}
+  details.job summary{grid-template-columns:1fr 24px}
+  details.job .when{grid-column:1/-1}
+  details.job ul{margin-left:0}
+  .btn.ghost{margin-left:0}
+  .giant{top:22%}
+}
+</style>
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<canvas id="swarm" aria-hidden="true"></canvas>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="../" aria-label="Romanno Tecnologia — início">
+      <svg viewBox="252 195 360 360" fill="none" aria-hidden="true"><circle cx="432" cy="375" r="167" stroke="#2E4A3E" stroke-width="10"/><circle cx="551" cy="255" r="15" fill="currentColor"/><g stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"><path d="M376 287V461"/><path d="M376 287H457L495 325V339L457 386H376"/><path d="M457 386L484 442"/></g><g fill="currentColor"><circle cx="376" cy="287" r="20"/><circle cx="376" cy="462" r="20"/><circle cx="495" cy="337" r="15"/></g><circle cx="493" cy="462" r="15" stroke="currentColor" stroke-width="11"/></svg>
+      ROMANNO
+    </a>
+    <nav class="menu" aria-label="Seções">
+      <a href="#projetos">Projetos</a><a href="#sobre">Sobre</a><a href="#trajetoria">Trajetória</a><a href="#contato">Contato</a>
+    </nav>
+    <a class="talk" href="../orcamento.html">Vamos conversar <span>↗</span></a>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="giant" aria-hidden="true">PORT<span>FÓLIO</span></div>
+    <div class="wrap">
+      <div class="photo"><img src="../assets/img/portfolio/gustavo-recorte.png" alt="Gustavo Romano" width="512" height="512"></div>
+      <div class="intro">
+        <div class="eyebrow">Aplicativos · Sistemas · Sites</div>
+        <p class="hello">Olá, eu sou</p>
+        <h1 class="name">Gustavo<br>Romano<i>.</i></h1>
+        <p class="role">Fundador da Romanno Tecnologia</p>
+        <p class="bio">Construo aplicativos, sistemas web, CRMs e sites para empresas que querem parar de improvisar. Antes de programar, entendo como o dinheiro e a informação circulam no negócio.</p>
+        <a class="btn" href="#projetos">Ver projetos ↓</a><a class="btn ghost" href="../orcamento.html">Pedir orçamento</a>
+      </div>
+      <div class="stats">
+        <p class="tagline"><span class="status"><i></i>Disponível para projetos</span></p>
+        <div class="stat"><b>6</b><span>anos em processos fiscais e financeiros</span></div>
+        <div class="stat"><b>2</b><span>plataformas em Java no ar</span></div>
+        <div class="stat"><b>10</b><span>projetos neste portfólio</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="blk build" id="projetos">
+    <div class="wrap">
+      <div class="sechead">
+        <div data-wire><div class="kick"><b>01</b> / Projetos selecionados</div><h2 class="h2">Trabalho que <em>roda no dia a dia.</em></h2></div>
+        <p class="lead" data-wire>Sistemas no ar, painéis de gestão, sites e marcas. Os painéis internos aparecem com dados de exemplo.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filtrar projetos" data-wire>
+        <button type="button" data-f="todos" aria-pressed="true">Todos</button>
+        <button type="button" data-f="sistemas" aria-pressed="false">Sistemas</button>
+        <button type="button" data-f="apps" aria-pressed="false">Aplicativos</button>
+        <button type="button" data-f="paineis" aria-pressed="false">Painéis</button>
+        <button type="button" data-f="sites" aria-pressed="false">Sites e lojas</button>
+        <button type="button" data-f="marca" aria-pressed="false">Marca</button>
+      </div>
+      <div class="projects">
+        <a class="proj wide" data-wire data-cat="apps sistemas" href="../projetos/buckley.html"><div class="im"><img src="../assets/img/buckley/tela-inicio.jpg" alt="Buckley, aplicativo de finanças" loading="lazy"></div><div class="meta"><span class="n">01</span><div><h3>Buckley</h3><small>Aplicativo · 2026</small></div><span class="go">↗</span></div></a>
+        <div class="proj" data-wire data-cat="sistemas paineis"><div class="im"><img src="../assets/img/portfolio/crm.jpg" alt="CRM de prospecção e propostas, com dados de exemplo" loading="lazy"></div><div class="meta"><span class="n">02</span><div><h3>CRM de prospecção e propostas</h3><small>Sistema interno · 2026</small></div></div></div>
+        <a class="proj" data-wire data-cat="sistemas" href="../projetos/romano-concursos.html"><div class="im"><img src="../assets/img/cases/concursos-home.jpg" alt="Romanno Concursos, plataforma de estudos" loading="lazy"></div><div class="meta"><span class="n">03</span><div><h3>Romanno Concursos</h3><small>Sistema web · 2026</small></div><span class="go">↗</span></div></a>
+        <a class="proj" data-wire data-cat="sistemas" href="../gustavo/demo-conferencia.html"><div class="im"><img src="../assets/img/portfolio/conferencia-nfe.jpg" alt="Conferência de notas fiscais com IA" loading="lazy"></div><div class="meta"><span class="n">04</span><div><h3>Conferência de notas com IA</h3><small>Agente de IA · 2026</small></div><span class="go">↗</span></div></a>
+        <a class="proj wide" data-wire data-cat="sites" href="../previa/camila-soares/"><div class="im"><img src="../assets/img/previas/camila-site.jpg" alt="Site da Dra. Camila Soares" loading="lazy"></div><div class="meta"><span class="n">05</span><div><h3>Sites para negócios locais</h3><small>Sites · 2026</small></div><span class="go">↗</span></div></a>
+        <a class="proj" data-wire data-cat="sites" href="../projetos/ravena-semijoias.html"><div class="im"><img src="../assets/img/portfolio/ravena-loja.jpg" alt="Loja virtual Ravena Semijoias" loading="lazy"></div><div class="meta"><span class="n">06</span><div><h3>Ravena Semijoias · loja</h3><small>E-commerce · 2026</small></div><span class="go">↗</span></div></a>
+        <div class="proj" data-wire data-cat="paineis"><div class="im"><img src="../assets/img/portfolio/redes.jpg" alt="Dashboard de redes sociais, com dados de exemplo" loading="lazy"></div><div class="meta"><span class="n">07</span><div><h3>Dashboard de redes sociais</h3><small>Painel · 2026</small></div></div></div>
+        <div class="proj" data-wire data-cat="paineis"><div class="im"><img src="../assets/img/portfolio/atendimento.jpg" alt="Dashboard de indicadores de atendimento, com dados de exemplo" loading="lazy"></div><div class="meta"><span class="n">08</span><div><h3>Dashboard de atendimento</h3><small>Painel · 2026</small></div></div></div>
+        <a class="proj" data-wire data-cat="marca" href="../projetos/ravena-semijoias.html#identidade"><div class="im"><img src="../assets/img/ravena/kit-p1.jpg" alt="Identidade visual Ravena Semijoias" loading="lazy"></div><div class="meta"><span class="n">09</span><div><h3>Ravena Semijoias · marca</h3><small>Identidade visual · 2026</small></div><span class="go">↗</span></div></a>
+        <a class="proj" data-wire data-cat="marca" href="../projetos/rm-apparel.html"><div class="im"><img src="../assets/img/rm/manual-p1.jpg" alt="Manual de marca R&amp;M Apparel" loading="lazy"></div><div class="meta"><span class="n">10</span><div><h3>R&amp;M Apparel</h3><small>Manual de marca · 2026</small></div><span class="go">↗</span></div></a>
+      </div>
+      <div class="tools" data-wire>
+        <span class="kick">Feito com</span>
+        <span>Java</span><span>Spring Boot</span><span>PostgreSQL</span><span>JavaScript</span><span>HTML e CSS</span><span>Python</span><span>n8n</span><span>Cloudflare Workers</span><span>Stripe</span><span>Claude</span><span>Excel e Power BI</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="blk build" id="rascunho">
+    <div class="wrap draft">
+      <div>
+        <div class="kick" data-wire><b>02</b> / Por baixo do capô</div>
+        <h2 class="h2" data-wire>Do rascunho <em>ao ar.</em></h2>
+        <p class="lead" data-wire>Toda tela começa como caixas e medidas, e só depois vira o painel que o cliente usa. Arraste para ver as duas versões da página do Buckley.</p>
+      </div>
+      <div data-wire>
+        <div class="compare" id="compare" style="--x:50%">
+          <img src="../assets/img/portfolio/buckley-rascunho.jpg" alt="Rascunho da página do Buckley, só com as caixas do layout" loading="lazy">
+          <img class="top" src="../assets/img/portfolio/buckley-pronto.jpg" alt="Página do Buckley pronta e publicada" loading="lazy">
+          <span class="lbl l1">Rascunho</span><span class="lbl l2">No ar</span>
+          <span class="handle" aria-hidden="true"></span>
+          <input type="range" min="0" max="100" value="50" aria-label="Comparar rascunho e versão publicada">
+        </div>
+        <div class="hint"><span>← Rascunho</span><span>Arraste para comparar</span><span>No ar →</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="blk build" id="sobre">
+    <div class="wrap">
+      <div class="about">
+        <div data-wire><div class="kick"><b>03</b> / Por trás do código</div><h2 class="h2">Mais que código. <em>Sistemas que trabalham.</em></h2></div>
+        <div data-wire>
+          <p class="txt">Sou o Gustavo, fundador da Romanno Tecnologia e estudante de Engenharia de Software. Trago seis anos em faturamento, rotinas fiscais e financeiras e suporte a ERP, e hoje construo do outro lado: sistemas em Java no ar, CRMs, painéis e agentes de IA para problemas que conheço por dentro.</p>
+          <p class="txt">Antes de abrir qualquer ferramenta, quero saber quem sofre com o problema, quanto ele custa e como medir. A tecnologia vem depois.</p>
+        </div>
+      </div>
+      <div class="cols">
+        <div class="col" data-wire>
+          <h4>Formação e especialidade</h4>
+          <div class="edu"><b>Engenharia de Software</b><small>UNINTER · formatura em 2028</small></div>
+          <div class="chips"><span>Sistemas web</span><span>Aplicativos (PWA)</span><span>CRM</span><span>Dashboards</span><span>Integrações e APIs</span><span>Automação com IA</span><span>Sites</span><span>Identidade visual</span></div>
+        </div>
+        <div class="col" data-wire>
+          <h4>Do diagnóstico ao ar</h4>
+          <ol class="steps">
+            <li><b>01</b><div><strong>Diagnóstico</strong><span>Conversa sobre o negócio, o processo atual e o objetivo.</span></div></li>
+            <li><b>02</b><div><strong>Proposta</strong><span>Escopo fechado, prazo e valor por escrito.</span></div></li>
+            <li><b>03</b><div><strong>Design</strong><span>Protótipo para aprovar antes de programar.</span></div></li>
+            <li><b>04</b><div><strong>Desenvolvimento</strong><span>Entregas semanais em ambiente de teste.</span></div></li>
+            <li><b>05</b><div><strong>No ar</strong><span>Publicação, acessos no seu nome e documentação.</span></div></li>
+          </ol>
+        </div>
+        <div class="quote" data-wire>
+          <p>Antes de escrever código, eu quero entender como o dinheiro e a informação circulam na sua empresa.</p>
+          <small>Gustavo Romano</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="blk build" id="trajetoria">
+    <div class="wrap">
+      <div data-wire><div class="kick"><b>04</b> / Trajetória</div><h2 class="h2">Sempre construindo. <em>Sempre no ar.</em></h2></div>
+      <div class="timeline">
+        <div data-wire>
+          <details class="job" open><summary><span class="when">2026 · hoje</span><h3>Fundador<small>Romanno Tecnologia</small></h3><span class="pm">+</span></summary>
+            <ul><li>Sites, sistemas web e automações com IA para pequenas e médias empresas, do diagnóstico à publicação.</li><li>Fluxo comercial automatizado: pedido de orçamento, painel de propostas integrado ao Trello, aceite e pagamento online. A proposta sai, em média, em 8 horas.</li></ul></details>
+          <details class="job"><summary><span class="when">2026 · hoje</span><h3>Analista de suporte técnico<small>Omie</small></h3><span class="pm">+</span></summary>
+            <ul><li>Casos complexos dos módulos fiscal, financeiro e de estoque do ERP, incluindo conciliação de NF-e e NFS-e com a SEFAZ.</li><li>Uso de IA (Gemini e Claude) para investigar a causa raiz e padronizar o registro dos atendimentos.</li></ul></details>
+          <details class="job"><summary><span class="when">2024 · 2025</span><h3>Analista de sistemas de faturamento<small>Minascoop</small></h3><span class="pm">+</span></summary>
+            <ul><li>Responsável pelo faturamento da cooperativa, da conferência à emissão das notas fiscais.</li><li>Relatórios gerenciais em Excel e Power BI e apoio a auditorias internas e externas.</li></ul></details>
+          <details class="job"><summary><span class="when">2020 · 2023</span><h3>Assistente administrativo<small>Cursos Amirom</small></h3><span class="pm">+</span></summary>
+            <ul><li>Assistente administrativo de janeiro de 2020 a abril de 2023.</li></ul></details>
+        </div>
+        <div class="live" data-wire>
+          <h4>No ar. <em>Em uso.</em></h4>
+          <a href="https://www.buckley.com.br/" target="_blank" rel="noopener"><b>01</b><span>Buckley<small>Aplicativo de finanças · 2026</small></span>↗</a>
+          <a href="https://romanoconcursos.com.br" target="_blank" rel="noopener"><b>02</b><span>Romanno Concursos<small>Plataforma de estudos · 2026</small></span>↗</a>
+          <a href="../"><b>03</b><span>Romanno Tecnologia<small>Site e fluxo de propostas · 2026</small></span>↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="blk build" id="contato">
+    <div class="wrap contact">
+      <div data-wire>
+        <div class="kick"><b>05</b> / Seu próximo projeto</div>
+        <h2 class="h2">Me conta o que <em>se repete.</em></h2>
+        <p class="lead">Se uma tarefa toma o seu tempo toda semana, ela pode virar sistema. Respondo em até 2 dias úteis.</p>
+        <a class="btn" href="../orcamento.html">Começar uma conversa ↗</a>
+      </div>
+      <div class="links" data-wire>
+        <a href="https://wa.me/5531933015571" target="_blank" rel="noopener"><span>WhatsApp<small>(31) 93301-5571</small></span>↗</a>
+        <a href="mailto:contato@romanno.com.br"><span>E-mail<small>contato@romanno.com.br</small></span>↗</a>
+        <a href="https://linkedin.com/in/gustavoromanno" target="_blank" rel="noopener"><span>LinkedIn<small>/in/gustavoromanno</small></span>↗</a>
+        <a href="https://github.com/gustavoromanno" target="_blank" rel="noopener"><span>GitHub<small>/gustavoromanno</small></span>↗</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Gustavo Romano · Romanno Tecnologia · CNPJ 64.518.482/0001-59</span><span>Belo Horizonte, MG · atendimento remoto no Brasil e no exterior</span></div></footer>
+
+<script>
+(function(){
+  var reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* ---------- enxame de cursores ---------- */
+  var cv = document.getElementById("swarm"), cx = cv.getContext("2d"), W, H, dpr, pts = [], mouse = {x:-999, y:-999};
+  function size(){ dpr = Math.min(devicePixelRatio || 1, 2); W = innerWidth; H = innerHeight; cv.width = W*dpr; cv.height = H*dpr; cx.setTransform(dpr,0,0,dpr,0,0); }
+  size(); addEventListener("resize", size);
+  var N = Math.round(Math.min(70, W*H/22000));
+  for (var i=0;i<N;i++) pts.push({x:Math.random()*W, y:Math.random()*H, vx:(Math.random()-.5)*.35, vy:(Math.random()-.5)*.35, s:.7+Math.random()*.6, c: Math.random()<.18 ? "#3FBF8A" : "rgba(241,245,242,.75)"});
+  addEventListener("pointermove", function(e){ mouse.x = e.clientX; mouse.y = e.clientY; }, {passive:true});
+  function arrow(p){
+    var a = Math.atan2(p.vy, p.vx) + Math.PI/2.6;
+    cx.save(); cx.translate(p.x, p.y); cx.rotate(a); cx.scale(p.s, p.s);
+    cx.beginPath(); cx.moveTo(0,0); cx.lineTo(0,11); cx.lineTo(3,8); cx.lineTo(5.5,12.5); cx.lineTo(7,11.8); cx.lineTo(4.6,7.4); cx.lineTo(8.5,7.4); cx.closePath();
+    cx.fillStyle = p.c; cx.fill(); cx.restore();
+  }
+  function tick(){
+    cx.clearRect(0,0,W,H);
+    for (var i=0;i<pts.length;i++){
+      var p = pts[i], dx = p.x-mouse.x, dy = p.y-mouse.y, d2 = dx*dx+dy*dy;
+      if (d2 < 14000){ var f = (14000-d2)/14000*.6; p.vx += dx/Math.sqrt(d2+1)*f; p.vy += dy/Math.sqrt(d2+1)*f; }
+      p.vx *= .985; p.vy *= .985;
+      var sp = Math.hypot(p.vx,p.vy); if (sp < .15){ p.vx += (Math.random()-.5)*.08; p.vy += (Math.random()-.5)*.08; }
+      p.x += p.vx; p.y += p.vy;
+      if (p.x<-20) p.x=W+20; if (p.x>W+20) p.x=-20; if (p.y<-20) p.y=H+20; if (p.y>H+20) p.y=-20;
+      arrow(p);
+    }
+    if (!reduce) requestAnimationFrame(tick);
+  }
+  tick();
+
+  /* ---------- seções que se montam a partir do rascunho ---------- */
+  function build(sec){
+    var els = sec.querySelectorAll("[data-wire]"), r0 = sec.getBoundingClientRect(), layer = document.createElement("div");
+    layer.className = "wirelayer"; sec.appendChild(layer);
+    [].forEach.call(els, function(el, k){
+      var r = el.getBoundingClientRect(); if (!r.width || !r.height) return;
+      var b = document.createElement("div"); b.className = "wbox";
+      b.style.cssText = "left:"+(r.left-r0.left)+"px;top:"+(r.top-r0.top)+"px;width:"+r.width+"px;height:"+r.height+"px";
+      b.innerHTML = "<i>"+Math.round(r.width)+" × "+Math.round(r.height)+"</i>";
+      layer.appendChild(b);
+      setTimeout(function(){ b.classList.add("on"); }, 60 + k*55);
+    });
+    setTimeout(function(){ sec.classList.add("built"); }, 500 + els.length*55);
+    setTimeout(function(){ layer.classList.add("out"); }, 900 + els.length*55);
+    setTimeout(function(){ layer.remove(); }, 1500 + els.length*55);
+  }
+  var secs = document.querySelectorAll(".build");
+  if (reduce || !("IntersectionObserver" in window)) { [].forEach.call(secs, function(s){ s.classList.add("built"); }); }
+  else {
+    var io = new IntersectionObserver(function(en){ en.forEach(function(x){ if (x.isIntersecting){ io.unobserve(x.target); build(x.target); } }); }, {threshold:.18});
+    [].forEach.call(secs, function(s){ io.observe(s); });
+  }
+
+  /* ---------- filtros dos projetos ---------- */
+  var bts = document.querySelectorAll(".filters button"), cards = document.querySelectorAll(".proj");
+  [].forEach.call(bts, function(b){ b.addEventListener("click", function(){
+    [].forEach.call(bts, function(x){ x.setAttribute("aria-pressed", x===b ? "true" : "false"); });
+    var f = b.dataset.f;
+    [].forEach.call(cards, function(c){ c.hidden = !(f==="todos" || (" "+c.dataset.cat+" ").indexOf(" "+f+" ")>-1); });
+  }); });
+
+  /* ---------- rascunho × pronto ---------- */
+  var cmp = document.getElementById("compare"), rng = cmp.querySelector("input");
+  rng.addEventListener("input", function(){ cmp.style.setProperty("--x", rng.value + "%"); });
+
+  /* ---------- menu marca a seção atual ---------- */
+  var links = document.querySelectorAll(".menu a");
+  var io2 = new IntersectionObserver(function(en){ en.forEach(function(x){ if (x.isIntersecting){ [].forEach.call(links, function(a){ a.classList.toggle("on", a.getAttribute("href")==="#"+x.target.id); }); } }); }, {rootMargin:"-45% 0px -50% 0px"});
+  ["projetos","sobre","trajetoria","contato"].forEach(function(id){ io2.observe(document.getElementById(id)); });
+})();
+</script>
+</body>
+</html>
